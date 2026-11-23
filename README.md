@@ -1,4 +1,4 @@
-3proxy on pfsense 2.8.1
+3proxy on pfSense
 ---
 [![Upstream](https://img.shields.io/badge/Upstream-3proxy-blue?logo=github)](https://github.com/3proxy/3proxy)
 ___
